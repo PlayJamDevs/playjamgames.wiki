@@ -35,6 +35,8 @@ El mapeo de los controles es el siguiente:
 
 ![image](https://user-images.githubusercontent.com/111393321/186843596-46558037-b878-4660-9b66-cb4043306032.png)
 
+_Recomendamos mapear teclas adicionales como alternativas al joystick_.
+
 2. El launcher utiliza los [EXIT_CODES](https://www.computerhope.com/jargon/e/exit-status.htm#:~:text=An%20exit%20status%20is%20the,exit%20status%20is%20an%20integer.)** del juego para obtener información de la partida. Es **crítico** que comprendas esta parte, ya que es lo que permite que el launcher funcione como lo hace.
 
 ![image](https://user-images.githubusercontent.com/111393321/186844107-88a82cbb-4047-42da-a003-54c6918528ab.png)
@@ -54,6 +56,8 @@ Ejemplo:
 3. Los juegos deben estar en el lenguage español como predeterminado.
 
 4. La aplicación debe ejecutarse **FULLSCREEN**. Podés optar por la resolución que quieras para diseñar tu juego.
+
+5. Los juegos deben cerrarse inmediatamente con un *EXIT_CODE 0* al presionar la tecla _ESCCAPE_.
 
 ## CONFIGURACIONES ADICIONALES
 
