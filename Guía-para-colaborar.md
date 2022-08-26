@@ -1,3 +1,5 @@
+# Cómo aportar tus juegos
+
 ### Recomendamos familiarizarte con el [funcionamiento del launcher](https://github.com/PlayJamDevs/PlayJamLauncher/wiki/Funcionamiento-del-launcher) antes de continuar.
 
 Subir tu juego es muy sencillo. Lo único que tenés que tener en cuenta es lo siguiente:
