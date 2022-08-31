@@ -61,7 +61,7 @@ Ejemplo:
 
 ## Configuraciones Adicionales
 
-El launcher tiene la posibilidad de pasar argumentos a las aplicaciones que ejecuta a fin de que estas se adapten a los requerimientos de las partidas. Los argumentos son pasados como un _array de strings separados por espacios_.
+El launcher tiene la posibilidad de pasar argumentos a las aplicaciones que ejecuta a fin de que estas se adapten a los requerimientos de las partidas. Los argumentos son pasados como un _array de strings separados por espacios_. **Si no planeas tener tu juego en varios idiomas, podes ignorar esto**.
 
 **Orden de los argumentos:**
 
