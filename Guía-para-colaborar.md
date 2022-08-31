@@ -59,7 +59,7 @@ Ejemplo:
 
 5. Los juegos deben cerrarse inmediatamente con un *EXIT_CODE 0* al presionar la tecla _ESCCAPE_.
 
-## CONFIGURACIONES ADICIONALES
+## Configuraciones Adicionales
 
 El launcher tiene la posibilidad de pasar argumentos a las aplicaciones que ejecuta a fin de que estas se adapten a los requerimientos de las partidas. Los argumentos son pasados como un _array de strings separados por espacios_.
 
