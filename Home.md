@@ -8,4 +8,6 @@ Para sumarte como desarrollador, ingresá a nuestro [Discord](https://discord.gg
 
 -----------------------------------------------------
 
+## IMPORTANTE
+
 Si querés saber más acerca del launcher y cómo funciona, seguí este [link](https://github.com/PlayJamDevs/PlayJamLauncher/wiki) para saber más.
