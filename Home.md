@@ -4,7 +4,7 @@
 
 ## Esta wiki detalla cómo contribuir con tus juegos al proyecto.
 
-Para sumarte como desarrollador, ingresá a nuestro [Discord](https://discord.gg/Z3NuDqEXJm)!
+Para sumarte como desarrollador, ingresá a nuestro [Discord](https://discord.gg/6Jf5Wp8sVE)!
 
 -----------------------------------------------------
 
