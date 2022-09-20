@@ -1,5 +1,11 @@
 **Recomendamos familiarizarte con el [funcionamiento del launcher](https://github.com/PlayJamDevs/PlayJamLauncher/wiki/Funcionamiento-del-launcher) antes de continuar.**
 
+## Aclaraciones sobre Git
+
+Si no estás familiarizado con **git** o la plataforma de **github**, podés subir tu juego a otra plataforma (itch.io, Gdrive) y compartir el link en nuestro [Discord](https://discord.gg/6Jf5Wp8sVE).
+
+El **main branch esta protegido**. Esto quiere decir que para poder subir tu juego al repositorio, primero tenés que crear una branch propia y hacer un PR *(pull request)* para solicitar agregarlo.
+
 ## Subir tu juego es muy sencillo 
 
 Lo único que tenés que tener en cuenta para que tu juego sea reconocido, es respetar la siguiente jerarquía de carpetas y archivos:
