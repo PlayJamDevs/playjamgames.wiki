@@ -6,6 +6,8 @@ Si no estás familiarizado con **git** o la plataforma de **github**, podés sub
 
 El **main branch esta protegido**. Esto quiere decir que para poder subir tu juego al repositorio, primero tenés que crear una branch propia y hacer un PR *(pull request)* para solicitar agregarlo.
 
+_Si te mandaste alguna macana con el repo (puede pasar!), podés borrarlo completamente y clonarlo de vuelta, agregando los cambios que quieras hacer otra vez y repitiendo el proceso de crear branch, solicitar PR, etc._
+
 ## Subir tu juego es muy sencillo 
 
 Lo único que tenés que tener en cuenta para que tu juego sea reconocido, es respetar la siguiente jerarquía de carpetas y archivos:
