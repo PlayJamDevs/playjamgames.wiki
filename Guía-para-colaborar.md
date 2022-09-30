@@ -24,7 +24,7 @@ Eso es todo! Ya con esa estructura tu juego debería ser reconocido por el launc
 
 En resumen, estamos buscando **minijuegos hipercasuales**, con partidas rápidas y dinámicas, gameplay sencillo y claro, y con dificultad incremental.
 
-* Las partidas deberían durar entre 1 y 2 minutos (en lo posible).
+* Las partidas deberían durar no más de 2 minutos (1 minuto sería ideal).
 * Los controles son 8 direcciones y 2 botones.
 * No es necesario que los juegos tengan puntos o vidas, a menos que sea parte del gameplay (en los requerimientos técnicos explicamos por qué).
 * Los juegos pueden ser en 2D y 3D, pero hacemos énfasis en 2D cuando sea posible.
