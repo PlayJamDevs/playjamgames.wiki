@@ -11,3 +11,7 @@ Para sumarte como desarrollador, ingresá a nuestro [Discord](https://discord.gg
 ## IMPORTANTE
 
 Si querés saber más acerca del launcher y cómo funciona, seguí este [link](https://github.com/PlayJamDevs/PlayJamLauncher/wiki) para saber más.
+
+## REPOSITORIO ALTERNATIVO
+
+Si no sabés usar Github para colaborar, tenemos un repositorio público en Gdrive para que puedas subir ahí tus juegos. El link no es público, pero podés obtenerlo uniéndote a nuestro [Discord](https://discord.gg/6Jf5Wp8sVE).
