@@ -1,5 +1,7 @@
 **Recomendamos familiarizarte con el [funcionamiento del launcher](https://github.com/PlayJamDevs/PlayJamLauncher/wiki/Funcionamiento-del-launcher) antes de continuar.**
 
+**Recomendamos también que [utilices los proyectos pre-armados para tu engine](https://github.com/PlayJamDevs/playjamgames/releases), para así ahorrarte trabajo extra en el setup inicial**.
+
 ## Aclaraciones sobre Git
 
 Si no estás familiarizado con **git** o la plataforma de **github**, podés subir tu juego a otra plataforma (itch.io, Gdrive) y compartir el link en nuestro [Discord](https://discord.gg/6Jf5Wp8sVE).
