@@ -41,7 +41,7 @@ En resumen, estamos buscando **minijuegos hipercasuales**, con partidas rápidas
 
 El mapeo de los controles es el siguiente:
 
-![image](https://user-images.githubusercontent.com/22467336/198826385-7e251d02-9d3d-4e9a-977e-1eca9ee04469.png)
+![image](https://user-images.githubusercontent.com/22467336/198827022-876aa0b1-81a7-427b-ad81-5f572ecf5da4.png)
 
 ![image](https://user-images.githubusercontent.com/111393321/186843596-46558037-b878-4660-9b66-cb4043306032.png)
 
